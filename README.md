@@ -43,7 +43,7 @@ Creating the agents is the fast part. The standard pace spends its days on fill-
 
 ## License
 
-Licensed under the Apache License, Version 2.0. See `LICENSE` for the full text. You may use, copy, modify, and distribute these templates, including commercially, under that license.
+Copyright 2026 Joe Barlek. Licensed under the Apache License, Version 2.0. See `LICENSE` for the full text. You may use, copy, modify, and distribute these templates, including commercially, under that license.
 
 Third-party data referenced here remains under its own terms. Attribution, share-alike, and use restrictions imposed by a data publisher apply to that data and to works derived from it, and are not altered by this license.
 
