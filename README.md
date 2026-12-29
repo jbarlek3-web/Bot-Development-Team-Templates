@@ -33,4 +33,8 @@ The allowlist is in `docs/jurisdiction-gate.md` and is part of every template, s
 
 ## License
 
-Proprietary. See `LICENSE`. Replace the licensor bracket in `LICENSE` with the licensor's legal name before distribution.
+Licensed under the Apache License, Version 2.0. See `LICENSE` for the full text. You may use, copy, modify, and distribute these templates, including commercially, under that license.
+
+Third-party data referenced here remains under its own terms. Attribution, share-alike, and use restrictions imposed by a data publisher apply to that data and to works derived from it, and are not altered by this license.
+
+These templates are coordination aids, not legal, engineering, surveying, planning, tax, or financial advice. Licensed professionals must review and approve work that requires a license.
