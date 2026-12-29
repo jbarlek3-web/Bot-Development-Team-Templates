@@ -18,6 +18,14 @@ A setup plan for a lean local team: one human owner, 6 to 8 AI agents, one proje
 **Time frame**
 5 working days to set up. 30 days to settle. 1 test project, end to end, before you use the team on a live project.
 
+## Fast-track schedule — about 1 working day
+
+Creating the agents is the fast part. The standard pace above spends its days on fill-ins, per-agent tests, handoff dry runs, and test projects, at a part-time operator's pace. If your criteria, budgets, approval rules, and formulas are already written down, compress the calendar — do not skip the checks. The jurisdiction gate, the per-agent test, the dry run, the test project pass criteria, and the go-live checklist all still apply, in the same order. If a test fails or a handoff breaks twice, drop back to the standard pace for that section. The settle period and reviews still run, in the background, while the team works supervised.
+
+- **Morning:** Day 0 fill-ins in one sitting, then load Agents 1 to 3 and run each agent's test from this guide.
+- **Afternoon:** Load Agents 4 to 8 (skip the optional agents you are not using), run each test, then walk the test project through every loaded agent end to end.
+- **End of day:** Fix broken handoffs, run the approval check and go-live checklist, and go live supervised the next morning. The 30-day settle runs while the team works.
+
 ## Before You Start — Day 0
 
 Do these before Day 1. Do not load an agent until these are done.

@@ -16,6 +16,16 @@ The allowlist is in `docs/jurisdiction-gate.md` and is part of every template, s
 - `docs/jurisdiction-gate.md` — the approved-jurisdiction allowlist and the hard-stop rule.
 - `docs/orchestrator-handbook.md` — how the orchestrator creates and runs the team.
 
+## Setup time
+
+| Team | Standard pace | Fast-track, criteria ready |
+|---|---|---|
+| Small, 6–8 agents | 5 working days, 1 test project, 30 days to settle | About 1 working day |
+| Regional, 11–14 agents | 10 working days, 2 test projects, 30 days to settle, 90-day review | 2–3 working days |
+| Enterprise/National, 22 agents | 30 days for the core, 3 test projects, 60 days to settle, 90-day review | About 1 working week for the core |
+
+Creating the agents is the fast part. The standard pace spends its days on fill-ins, per-agent tests, handoff dry runs, and test projects at a part-time operator's pace. Fast-track compresses the calendar when your criteria, budgets, approval rules, and formulas are already written down; it skips none of the checks, and the settle period still runs while the team works supervised. Each setup guide carries both schedules.
+
 ## How to use it
 
 1. Pick a team size. Start lean and add an agent only when its work is taking time away from moving the project forward.

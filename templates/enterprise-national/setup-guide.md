@@ -18,6 +18,16 @@ A setup plan for an enterprise / national team: a human owner, human leads for f
 **Time frame**
 30 days to set up the 22-agent core. 60 days to settle. Review at 90 days. 3 test projects, across regions, end to end, before you use the team on live projects. Pods are added only after the core is settled, and only when a pod's scaling rule is met.
 
+## Fast-track schedule — about 1 working week for the core
+
+Creating the agents is the fast part. The standard pace above spends its days on fill-ins, per-agent tests, handoff dry runs, and test projects, at a part-time operator's pace. If your criteria, budgets, approval rules, and formulas are already written down, compress the calendar — do not skip the checks. The jurisdiction gate, the per-agent test, the dry run, the test project pass criteria, and the go-live checklist all still apply, in the same order. If a test fails or a handoff breaks twice, drop back to the standard pace for that section. The settle period and reviews still run, in the background, while the team works supervised.
+
+- **Day 1:** Week 0 fill-ins, foundation, standards, and governance in one pass.
+- **Day 2:** Load Divisions 1 and 2, Agents 1 to 8, with each agent's test.
+- **Day 3:** Load Divisions 3 and 4, Agents 9 to 15, with each agent's test.
+- **Day 4:** Load Division 5, Agents 16 to 22, then the dry run.
+- **Day 5:** Walk the 3 test projects across regions, fix broken handoffs, approval check, go-live checklist, and go live supervised in one region first. The 60-day settle and 90-day review run while the team works. Pods still wait until the core is settled and a scaling rule is met — fast-track does not move pod timing.
+
 ## Before You Start — Week 0
 
 Do these before Week 1. Do not load an agent until these are done.

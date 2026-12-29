@@ -19,6 +19,14 @@ A setup plan for a regional team: a Regional Director, human leads for each func
 **Time frame**
 10 working days to set up. 30 days to settle. Review at 90 days. 2 test projects, in different markets, end to end, before you use the team on live projects.
 
+## Fast-track schedule — 2 to 3 working days
+
+Creating the agents is the fast part. The standard pace above spends its days on fill-ins, per-agent tests, handoff dry runs, and test projects, at a part-time operator's pace. If your criteria, budgets, approval rules, and formulas are already written down, compress the calendar — do not skip the checks. The jurisdiction gate, the per-agent test, the dry run, the test project pass criteria, and the go-live checklist all still apply, in the same order. If a test fails or a handoff breaks twice, drop back to the standard pace for that section. The settle period and reviews still run, in the background, while the team works supervised.
+
+- **Day 1:** Day 0 fill-ins and foundation, then load the regional core, Agents 1 to 5, with each agent's test.
+- **Day 2:** Load Agents 6 to 13, and the 14th if used, with each agent's test.
+- **Day 3:** Dry run on the 2 test projects in different markets, fix broken handoffs, approval check, go-live checklist, go live supervised. The 30-day settle and 90-day review run while the team works.
+
 ## Before You Start — Day 0
 
 Do these before Day 1. Do not load an agent until these are done.
