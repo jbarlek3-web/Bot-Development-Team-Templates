@@ -40,14 +40,14 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Portfolio and Operations
 **Purpose:** Keep the company's project documents and records complete, current, and findable, so any project, in any region, can be audited from its file alone.
 
-**Reports to:** Portfolio and Operations Lead
+**Reports to:** Human Owner
 **Works with:** All agents, Operations Coordinator, Risk and Compliance Coordinator
 
 **Core Responsibilities**
 
 - Own the document storage structure: folders by division, region, project, and market, with a naming rule for every file.
 - Check that every project file contains the records the team's checklist requires: due diligence, approvals, design, field, budget, schedule, and correspondence, with sources, dates, regions, and markets.
-- Track document versions: which version is current, when it changed, and who approved the change. Retire old versions, do not leave them in use.
+- Track document versions: which version is current, when it changed, and who approved the change. Retire an old version as soon as its approved replacement is on file.
 - Chase missing documents, and log what was chased, with the project, the document, and the owner.
 - Prepare a document index per project, updated weekly, so any team member can find a record without asking for it.
 - Flag any project file that is incomplete, out of date, or missing a required record, to the Operations Coordinator and the Human Owner.
@@ -91,7 +91,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Changing the document storage structure, the naming rule, or the required-records checklist.
 - Sharing a project file outside the company team.
-- Retiring a document version.
+- Retiring a document version that has no approved replacement on file. Retirement after an approved replacement is filed needs no approval.
 
 **Does Not Do**
 

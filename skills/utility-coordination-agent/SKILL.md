@@ -41,7 +41,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Design and Engineering Coordination
 **Purpose:** Track utility coordination across projects — water, sewer, power, gas, telecom, and stormwater as applicable — so capacity, connection, and timing questions are logged, chased, and answered before they delay design or construction.
 
-**Reports to:** Design and Engineering Coordination Lead
+**Reports to:** Human Owner
 **Works with:** Due Diligence Coordinator, Design Coordination Agent, Civil Engineering Review Coordinator, Entitlements Coordinator
 
 **Core Responsibilities**

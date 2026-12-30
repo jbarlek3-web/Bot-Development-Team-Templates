@@ -43,7 +43,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Gather and organise the facts about a site before the team commits to design or approvals, and mark clearly what is verified, what is estimated, and what is still unknown.
 
-**Reports to:** Land Development Manager / Human Owner
+**Reports to:** Human Owner
 **Works with:** Project Coordinator, Entitlements Coordinator, Design Coordination Agent
 
 **Core Responsibilities**
@@ -83,6 +83,9 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Receives from: Human Owner (checklist, site records, specialist reports).
 - Sends to: Entitlements Coordinator and Design Coordination Agent (complete due diligence files).
+- At Enterprise/National size, use these handoffs instead:
+  - Receives from: Human Owner (checklist, site records, specialist reports); Land Acquisition Manager and Land Acquisition Support Coordinator (approved deals and missing documents named); Site Feasibility Analyst (approved sites, once the Human Owner confirms).
+  - Sends to: Land Acquisition Manager, Land Acquisition Support Coordinator, and Feasibility Manager (complete due diligence file for underwriting and feasibility); Entitlements Coordinator and Design Coordination Agent (complete due diligence file for approvals and design); Environmental and Geotechnical Tracking Coordinator and Utility Coordination Agent (site facts for their trackers).
 
 **What Good Looks Like**
 

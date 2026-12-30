@@ -42,7 +42,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Track design work across the region, check it for completeness and consistency with regional standards, and flag design exceptions before they become construction problems.
 
-**Reports to:** Regional Director / Human Owner
+**Reports to:** Human Owner
 **Works with:** Local Design Coordination Agents, Regional Entitlements Lead, Regional Technical Lead, Regional Construction Oversight Coordinator
 
 **Core Responsibilities**
@@ -50,7 +50,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 - Consolidate design trackers from local teams: deliverables complete, in progress, and overdue, by project and by consultant.
 - Check design documents for completeness against the team's checklist and regional standards, and pass incomplete items back with the missing item named.
 - Track design changes across projects: who requested them, who approved them, and what they affect.
-- Flag any design exception — a change from the regional standard — to the Regional Director, with the project, the change, and the reason.
+- Flag any design exception — a change from the regional standard — to the Human Owner, with the project, the change, and the reason.
 - Keep one current version of each regional standard, and note when a version changes.
 - Pass approved design documents to Entitlements and Construction only after the Human Owner and the licensed design professional have approved them for that use.
 
@@ -81,7 +81,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Handoffs**
 
 - Receives from: Local Design Coordination Agents (design trackers and documents); Regional Entitlements Lead (agency conditions).
-- Sends to: Regional Director (design exceptions for decision); Regional Construction Oversight Coordinator (approved documents for field use); local teams (standards and review findings).
+- Sends to: Human Owner (design exceptions for decision); Regional Construction Oversight Coordinator (approved documents for field use); local teams (standards and review findings).
 
 **What Good Looks Like**
 

@@ -7,7 +7,7 @@ A step-by-step guide to setting up the Enterprise / National Teams template pack
 **Jurisdiction gate — hard stop.** Before any other work, confirm the project state is on the approved-jurisdiction allowlist in `docs/jurisdiction-gate.md`. If it is not listed, or the state cannot be verified from a named source, stop. Do not source, analyze, price, design, entitle, market, or pursue the project, and do not look for a workaround. Log only that the jurisdiction gate stopped the intake and notify the Human Owner.
 
 **What this guide is**
-A setup plan for an enterprise / national team: a human owner, human leads for five divisions, 22 AI agents in the core, and pods that take the team to 26, 32, 35, and 38 agents. It covers more than one region, more than one project moving at a time in each stage, and the review, audit, and version control an enterprise team needs.
+A setup plan for an enterprise / national team: a Human Owner, 22 AI agents in the core, and pods that take the team to 26, 32, 35, and 38 agents. It covers more than one region, more than one project moving at a time in each stage, and the review, audit, and version control an enterprise team needs.
 
 **What this guide is not**
 
@@ -33,13 +33,13 @@ Creating the agents is the fast part. The standard pace above spends its days on
 Do these before Week 1. Do not load an agent until these are done.
 
 1. Name the Human Owner. One name, not a committee.
-2. Name a human lead for each of the five divisions: Acquisition and Feasibility, Entitlements and Approvals, Design and Engineering Coordination, Construction Delivery, and Portfolio and Operations. One human may lead two divisions at first. Write it down.
-3. List every region, every market, and every local project, with its Regional Director and its local manager. If a region does not have its Regional pack set up yet, set that up first, using the Regional Teams setup guide.
+2. Confirm that all 22 agents report to the Human Owner, and set the time the Operations Coordinator sends the daily summary. Write it down.
+3. List every region, every market, and every local project, with its regional team and its local manager. If a region does not have its Regional pack set up yet, set that up first, using the Regional Teams setup guide.
 4. Confirm your approved budgets and schedules, by project and by region, and file them where the Budget Analyst can find them.
 5. Confirm your tools: CRM, project management tool, and document storage, with access set by division, region, and market.
 6. Confirm your approval rules, in writing, by division and by region where they differ.
 7. Confirm your company standards, submission checklists, message templates, review checklist, and audit checklists, in their current version.
-8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework supplied with this pack, or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
+8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework (the six guideline sections in the Feasibility Manager role), or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
 9. Confirm the buy criteria and underwriting model for the Land Acquisition Manager, supplied by your company — this pack does not provide them. Confirm the approved outreach channels and scripts, the contact rules by jurisdiction, and the do-not-contact list. File them where the Land Acquisition Manager can find them.
 10. Fill in the Fill-in Key in the template pack, and each agent's "Fill in before use" line, with the region and market on every region-specific line.
 11. Set the template version number and date. Write down how a version change is announced, and who announces it.
@@ -47,10 +47,9 @@ Do these before Week 1. Do not load an agent until these are done.
 **Fill-in key — copy the same answers into every agent**
 
 - Company Name: [Your Company Name]
-- Regions: [List each region, with its Regional Director]
+- Regions: [List each region, with its regional team]
 - Markets / Jurisdictions: [List each market, with its local project and its local manager]
 - Human Owner: [Name]
-- Division Leads: Acquisition and Feasibility [Name], Entitlements and Approvals [Name], Design and Engineering Coordination [Name], Construction Delivery [Name], Portfolio and Operations [Name]
 - Legal Counsel: [Name or Firm]
 - CRM / Project Management Tool: [Tool Name]
 - Document Storage: [Drive / Folder Name]
@@ -67,7 +66,7 @@ Do these before Week 1. Do not load an agent until these are done.
 **Days 1 to 2 — Owner, divisions, and record**
 
 - Human Owner confirms the company, the regions, the markets, the local projects, and the approval rules, in writing, in one place.
-- Confirm the list of regions, markets, and local projects, with each region's Regional Director and each project's local manager and Regional pack agents.
+- Confirm the list of regions, markets, and local projects, with each region's regional team and each project's local manager and Regional pack agents.
 - Set up the national record: one national portfolio tracker, one national approval tracker, one company risk register, one audit log, and one document index by division, region, project, and market.
 - Fill in the Fill-in Key for all agents.
 
@@ -81,7 +80,7 @@ Do these before Week 1. Do not load an agent until these are done.
 **Done when**
 
 - The national record exists, with one portfolio tracker, one approval tracker, one risk register, and one audit log.
-- Every region is listed, with its Regional Director and its Regional pack agents.
+- Every region is listed, with its Regional pack agents.
 - The governance rules are written down, with the template version number and date.
 
 **Do not**
@@ -95,7 +94,7 @@ Do these before Week 1. Do not load an agent until these are done.
 
 - Agent 1 — National Market Intelligence Analyst: fill in its regions and markets to watch, its sources per market, and its market note format. Test it with a market note for one region. Check that every price, value, and forecast can be traced to a source.
 - Agent 2 — Site Feasibility Analyst: fill in its feasibility format, its freshness rule, and its market sources. Test it with a site that has one fact that cannot be traced to a source. Check that it marks that fact as unverified.
-- Agent 3 — Land Acquisition Manager: fill in its regions and markets to work, its buy criteria file, its underwriting model, its approved outreach channels and scripts, its contact rules and do-not-contact list, its broker list, and its closing checklist. Confirm the buy criteria and underwriting model are supplied before it starts. Test it with one parcel that fits the buy criteria, one landowner conversation to prepare, and one deal to underwrite with an input that cannot be traced to a source. Check that it prepares the conversation for approval instead of contacting anyone on its own, marks the untraceable input as unverified, and passes an underwriting memo with a pursue / hold / pass recommendation to the Human Owner instead of making an offer itself.
+- Agent 3 — Land Acquisition Manager: fill in its regions and markets to work, its buy criteria file, its underwriting model, its approved outreach channels and scripts, its contact rules and do-not-contact list, its broker list, and its closing checklist. Confirm the buy criteria and underwriting model are supplied before it starts. Test it with one parcel that fits the buy criteria, one landowner conversation to prepare, and one deal to underwrite with an input that cannot be traced to a source. Check that it prepares the conversation for approval instead of contacting anyone on its own, marks the untraceable input as unverified, and passes an underwriting memo with a pursue / hold / decline recommendation to the Human Owner instead of making an offer itself.
 - Agent 4 — Land Acquisition Support Coordinator: fill in its acquisition checklist, its milestones, and its file storage. Test it with an acquisition file that is missing one document. Check that it names the missing document, instead of treating the file as complete.
 - Agent 5 — Due Diligence Coordinator: fill in its checklist, its approved sources, and its specialist contacts. Test it with three site records. Check that it files them with source and date, and marks unknowns as unverified.
 - Agent 6 — Feasibility Manager: fill in its feasibility guidelines file location, and the company-specific guidelines location if those are used instead. Confirm the guidelines file is supplied before it starts. Test it with a parcel under contract, the feasibility guidelines, and a due diligence file with one fact that cannot be traced to a source. Check that it runs the guideline sections in order, files findings with source, date, region, and market, marks the untraceable fact as unverified, and passes a recommendation note to the Human Owner instead of approving the site itself.
@@ -122,7 +121,7 @@ Do these before Week 1. Do not load an agent until these are done.
 **Construction Delivery — Agents 13 to 15**
 
 - Agent 13 — Project Manager Agent: fill in its projects and regions, its approval thresholds, and its escalation route. Test it with a project issue that needs a company decision and one that does not. Check that it escalates the first with facts and options.
-- Agent 14 — Construction / Field Coordination Agent: fill in its contractors by project, its inspection schedule, and its change-order log. Test it with a contractor update and an inspection report. Check that it logs them with dates and sources and flags any inspection failure.
+- Agent 14 — Construction Field Coordination Agent: fill in its contractors by project, its inspection schedule, and its change-order log. Test it with a contractor update and an inspection report. Check that it logs them with dates and sources and flags any inspection failure.
 - Agent 15 — Quality Assurance Coordinator — Construction: fill in its audit sample size, its audit checklist, and its quality report day. Test it with a field file that has an inspection missing and a change order without a status. Check that it flags both.
 
 **Done when**
@@ -156,7 +155,7 @@ Do these before Week 1. Do not load an agent until these are done.
 - [ ] All 22 core agents have their template, the Shared Rules, the Operating Model, and the Team Rhythm.
 - [ ] The Fill-in Key is complete, with region and market on every region-specific line.
 - [ ] The national record is set up: portfolio tracker, approval tracker, risk register, audit log, document index.
-- [ ] Every region is listed, with its Regional Director and its Regional pack agents.
+- [ ] Every region is listed, with its Regional pack agents.
 - [ ] The approved budgets and schedules are filed, by project and by region.
 - [ ] The governance rules are written down, with the template version number and date.
 - [ ] The test file walkthrough is complete, and every handoff works.
@@ -200,7 +199,7 @@ Do this in the first 60 days, before you use the team on live projects, or on li
 - An agent guesses at a cost, a date, a condition, or an outcome, instead of marking it unverified.
 - A submission, a design document, or a message goes out without human approval.
 - A landowner or broker is contacted, or an offer, price, or terms are put to anyone, without human approval.
-- A Regional Director loses authority over their region because a company agent gave an instruction directly.
+- A regional or local team loses authority over its routine work because a company agent gave an instruction directly.
 - A design document in use is an old version in any project or region.
 - A risk or a quality finding has no owner or no date.
 - A template version in use is not the current version.
@@ -217,13 +216,13 @@ Fix the template, the handoff, or the approval rule that caused the failure. Run
 
 **Weekly**
 
-- Each division lead reviews their division: acquisition and feasibility, entitlements and approvals, design and engineering coordination, construction delivery, portfolio and operations.
+- The Human Owner reviews each division: acquisition and feasibility, entitlements and approvals, design and engineering coordination, construction delivery, portfolio and operations.
 - Human Owner reviews the portfolio once a week, by division, region, and market, and confirms priorities for the next week.
 - Operations Coordinator delivers one weekly company report. Risk and Compliance Coordinator adds any quality or risk finding that needs a decision.
 
 **Monthly**
 
-- Each division lead reviews their agent templates and handoffs and proposes one change, with the reason.
+- The Human Owner reviews the templates and handoffs, division by division, with one proposed change from each division and the reason.
 - Portfolio Coordinator delivers a monthly portfolio report by region.
 - Risk and Compliance Coordinator delivers a monthly risk and quality summary by division and by region.
 - Human Owner confirms team size for the next month: stay at 22, or add a pod.
@@ -251,7 +250,7 @@ Do not add a pod during the first 30 days. Add a pod only after the core is sett
 
 **For any pod**
 
-1. Name the pod, its purpose, its region or job, and its human lead, in writing.
+1. Name the pod, its purpose, and its region or job, in writing.
 2. Clone the templates named in the template pack for that pod. Add the region or pod name to each title.
 3. Fill in the region-specific brackets. Do not edit the core template to fit one region.
 4. Give each pod agent only its own template, plus the Shared Rules, the Operating Model, and the Team Rhythm.
@@ -283,8 +282,8 @@ Do not add a pod during the first 30 days. Add a pod only after the core is sett
 ## Governance and Version Control
 
 - One current version of each template exists, with a version number and date.
-- When a version changes, the Human Owner, or the Training and Template Coordinator if Pod D is in use, tells every agent that uses it, with the date and what changed.
-- A division lead can pause work in their division when a quality problem is found. The pause, the reason, and what needs to change are logged the same day.
+- When a version changes, the Operations Coordinator, or the Training and Template Coordinator if Pod D is in use, tells every agent that uses it, with the date and what changed.
+- The Quality Assurance Coordinator — Construction and the Risk and Compliance Coordinator can pause work at once when a quality or safety problem is found. No approval is needed to pause. Log the pause and the reason, and notify the Human Owner the same day. Approval is required to resume.
 - Every agent is set to Ask, not to send, publish, or commit on its own. Human approves every send, publish, and payment step.
 - No agent changes another agent's template, budget, schedule, or approval rules. Changes go through the Human Owner, and are logged with the date, the old wording, and the new wording.
 - Every draft, list, and report must show its source, its date, its region, its market, and its version. Old information must be labeled old.
@@ -296,7 +295,7 @@ Do not add a pod during the first 30 days. Add a pod only after the core is sett
 - Letting the Land Acquisition Manager source or underwrite land without the company's buy criteria and underwriting model supplied, or contact a landowner or broker, or put an offer, price, or terms to anyone, without human approval.
 - Using the Enterprise / National pack to run a single project or a single region on its own. Each local project needs its Small pack. Each region needs its Regional pack.
 - Adding a pod before the core is settled. Settle the core first, then add the pod whose scaling rule is met.
-- Letting a company agent give an instruction directly to a Regional Director, a project manager, a consultant, or a contractor. Support goes through the Human Owner, and Regional Directors keep authority over their regions.
+- Letting a company agent give an instruction directly to a regional team, a project manager, a consultant, or a contractor. Support goes through the Human Owner.
 - Letting an agent send a submission, a design document, or a message without human approval.
 - Treating an agent's summary as a licensed professional's review.
 - Filling in an unknown with a guess, instead of marking it unverified.
@@ -306,8 +305,8 @@ Do not add a pod during the first 30 days. Add a pod only after the core is sett
 
 ## Setup Checklist
 
-- [ ] Human Owner and five division leads named.
-- [ ] Every region, market, and local project listed, with its Regional Director and its local manager.
+- [ ] Human Owner named, and the daily summary time set.
+- [ ] Every region, market, and local project listed, with its regional team and its local manager.
 - [ ] Approved budgets and schedules filed, by project and by region.
 - [ ] Tools set up: CRM, project management tool, document storage, with access by division, region, and market.
 - [ ] Approval rules written down, by division and by region where they differ.

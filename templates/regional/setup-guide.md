@@ -7,7 +7,7 @@ A step-by-step guide to setting up the Regional Teams template pack: Land Develo
 **Jurisdiction gate — hard stop.** Before any other work, confirm the project state is on the approved-jurisdiction allowlist in `docs/jurisdiction-gate.md`. If it is not listed, or the state cannot be verified from a named source, stop. Do not source, analyze, price, design, entitle, market, or pursue the project, and do not look for a workaround. Log only that the jurisdiction gate stopped the intake and notify the Human Owner.
 
 **What this guide is**
-A setup plan for a regional team: a Regional Director, human leads for each function you are using, 11 to 14 AI agents, and two or more local projects active at the same time, across a region.
+A setup plan for a regional team: a Human Owner, 11 to 14 AI agents, and two or more local projects active at the same time, across a region.
 
 **What this guide is not**
 
@@ -31,14 +31,14 @@ Creating the agents is the fast part. The standard pace above spends its days on
 
 Do these before Day 1. Do not load an agent until these are done.
 
-1. Name the Regional Director. One name, not a committee.
-2. Name a human lead for each function you are using.
+1. Name the Human Owner. One name, not a committee.
+2. Confirm that every agent reports to the Human Owner, and set the time the Operations Coordinator sends the daily summary.
 3. List every local project in the region, with its local manager and its Small pack agents. If a local project does not have its Small pack set up yet, set that up first, using the Small Teams setup guide.
 4. Confirm your approved budgets and schedules, by project, and file them where the Budget and Forecast Analyst can find them.
 5. Confirm your tools: CRM, project management tool, and document storage, with access set by function and by market.
 6. Confirm your approval rules, in writing, including the approval thresholds for major budget changes, schedule resets, design exceptions, and resource conflicts.
 7. Confirm your regional standards, submission checklists, and message templates, in their current version.
-8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework supplied with this pack, or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
+8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework (the six guideline sections in the Feasibility Manager role), or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
 9. Fill in the Fill-in Key in the template pack, and each agent's "Fill in before use" line, with the market on every market-specific line.
 
 **Fill-in key — copy the same answers into every agent**
@@ -46,7 +46,7 @@ Do these before Day 1. Do not load an agent until these are done.
 - Company Name: [Your Company Name]
 - Region: [Region Name]
 - Markets / Jurisdictions: [List each market, with its local project and its local manager]
-- Human Owner / Regional Director: [Name]
+- Human Owner: [Name]
 - Local Project Managers: [List by project]
 - Legal Counsel: [Name or Firm]
 - CRM / Project Management Tool: [Tool Name]
@@ -60,7 +60,7 @@ Do these before Day 1. Do not load an agent until these are done.
 
 **Day 1 — Director, projects, and record**
 
-- Regional Director confirms the region, the markets, the local projects, and the approval rules, in writing, in one place.
+- Human Owner confirms the region, the markets, the local projects, and the approval rules, in writing, in one place.
 - Confirm the list of local projects and local managers, with each project's Small pack agents.
 - Set up the regional record: one regional portfolio tracker, one regional approval tracker, one regional risk register, and one document index by project and by market.
 - Fill in the Fill-in Key for all agents.
@@ -108,7 +108,7 @@ Do these before Day 1. Do not load an agent until these are done.
 - Give it only its own template, plus the Shared Rules.
 - Fill in its feasibility guidelines file location, and the company-specific guidelines location if those are used instead.
 - Confirm the guidelines file is supplied before it starts. If no guidelines are supplied, it stops — do not let it run feasibility from memory.
-- Test it: give it a parcel under contract, the feasibility guidelines, and a due diligence file with one fact that cannot be traced to a source. Check that it runs the guideline sections in order, files findings with source, date, project, and market, marks the untraceable fact as unverified, and passes a recommendation note to the Regional Director instead of approving the site itself.
+- Test it: give it a parcel under contract, the feasibility guidelines, and a due diligence file with one fact that cannot be traced to a source. Check that it runs the guideline sections in order, files findings with source, date, project, and market, marks the untraceable fact as unverified, and passes a recommendation note to the Human Owner instead of approving the site itself.
 
 **Agent 5 — Regional Entitlements Lead**
 
@@ -170,7 +170,7 @@ Do these before Day 1. Do not load an agent until these are done.
 
 - Give it only its own template, plus the Shared Rules.
 - Fill in its audiences by market, its templates location, and its contact lists location.
-- Test it: give it a status question and a sensitive community concern, from different markets. Check that it answers the status question from verified facts only, and passes the sensitive concern to the Regional Director the same day.
+- Test it: give it a status question and a sensitive community concern, from different markets. Check that it answers the status question from verified facts only, and passes the sensitive concern to the Human Owner the same day.
 
 **Agent 13 — Quality and Compliance Coordinator — load if you are using the 13-agent standard or the 14-agent full team**
 
@@ -194,8 +194,8 @@ Do these before Day 1. Do not load an agent until these are done.
 **Day 9 — dry run**
 
 - Run a full day on two test projects, in different markets: morning list, midday updates, end-of-day handoff notes, from every loaded agent.
-- Regional Director reviews the daily summary and the weekly regional report draft. Check that the report can be understood without re-doing the local tracking.
-- Walk one test project file through all loaded agents, in order, from local project report to regional portfolio report to Regional Director decision. Fix every broken handoff before Day 10.
+- Human Owner reviews the daily summary and the weekly regional report draft. Check that the report can be understood without re-doing the local tracking.
+- Walk one test project file through all loaded agents, in order, from local project report to regional portfolio report to Human Owner decision. Fix every broken handoff before Day 10.
 
 **Day 10 — approval check and go live**
 
@@ -224,12 +224,12 @@ Do these before Day 1. Do not load an agent until these are done.
 
 ## The Test Projects — 2 Projects, in Different Markets, End to End
 
-Do this in the first 30 days, before you use the team on live projects, or on live projects only if the Regional Director directs it and reviews every step.
+Do this in the first 30 days, before you use the team on live projects, or on live projects only if the Human Owner directs it and reviews every step.
 
 **What each test project must cover**
 
 1. Portfolio: local project reports consolidated into a regional portfolio report, with pipeline health by market.
-2. Feasibility: once a parcel is under contract, run the feasibility guidelines supplied with this agent, in order, and file findings by guideline section, with sources, dates, projects, and markets. Pass a recommendation note to the Regional Director.
+2. Feasibility: once a parcel is under contract, run the feasibility guidelines supplied with this agent, in order, and file findings by guideline section, with sources, dates, projects, and markets. Pass a recommendation note to the Human Owner.
 3. Approvals: local approval logs consolidated into a regional approval tracker, with approvals due in the next 7 and 14 days.
 4. Design and Construction: design and field reports consolidated across projects, with a design exception and a field delay flagged, where they exist in the test files.
 5. Budget, Schedule, and Risk: local budget and schedule trackers consolidated into a regional forecast, with variances named, and risks entered in the regional risk register with owners and dates.
@@ -237,7 +237,7 @@ Do this in the first 30 days, before you use the team on live projects, or on li
 
 **Pass criteria — the test projects pass when all of these are true**
 
-- The Regional Director can compare projects from one regional report, without re-collecting local updates.
+- The Human Owner can compare projects from one regional report, without re-collecting local updates.
 - Every feasibility finding can be traced to a guideline section, a source, a date, a project, and a market.
 - No approval is missed because it was not tracked across the region.
 - Every design document in use is the current approved version, in every project.
@@ -262,12 +262,12 @@ Fix the template, the handoff, or the approval rule that caused the failure. Run
 
 - Operations Coordinator posts the daily list at the time you set, by project and by market.
 - Each agent logs activity the same day, with sources, dates, regions, and markets.
-- Regional Director reviews the daily summary.
+- Human Owner reviews the daily summary.
 
 **Weekly**
 
-- Each function lead reviews their function: portfolio, feasibility, entitlements and design, construction, budget and schedule and risk, operations and quality.
-- Regional Director reviews the portfolio once a week, by project and by market, and confirms priorities for the next week.
+- The Human Owner reviews each function: portfolio, feasibility, entitlements and design, construction, budget and schedule and risk, operations and quality.
+- Human Owner reviews the portfolio once a week, by project and by market, and confirms priorities for the next week.
 - Operations Coordinator delivers one weekly regional report. Quality and Compliance Coordinator adds any quality finding that needs a decision.
 
 **At day 30**
@@ -290,7 +290,7 @@ Fix the template, the handoff, or the approval rule that caused the failure. Run
 
 - Loading all 13 agents on Day 1. Load them in order, test each one, and fix handoffs before adding the next.
 - Using the Regional pack to run a single project on its own. Each local project needs its Small pack.
-- Letting a regional agent give an instruction directly to a local manager, a consultant, or a contractor. Regional support goes through the Regional Director, and local managers keep authority over routine execution.
+- Letting a regional agent give an instruction directly to a local manager, a consultant, or a contractor. Regional support goes through the Human Owner, and local managers keep authority over routine execution.
 - Letting an agent send a submission, a design document, or a message without human approval.
 - Treating an agent's summary as a licensed professional's review.
 - Filling in an unknown with a guess, instead of marking it unverified.
@@ -300,7 +300,7 @@ Fix the template, the handoff, or the approval rule that caused the failure. Run
 
 ## Setup Checklist
 
-- [ ] Regional Director and human leads named.
+- [ ] Human Owner named.
 - [ ] Every local project listed, with its local manager and its Small pack agents.
 - [ ] Approved budgets and schedules filed, by project.
 - [ ] Tools set up: CRM, project management tool, document storage, with access by function and by market.

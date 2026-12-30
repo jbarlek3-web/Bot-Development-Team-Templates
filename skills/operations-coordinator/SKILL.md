@@ -40,8 +40,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Portfolio and Operations
 **Purpose:** Keep the whole enterprise / national team organised day to day, so work moves between divisions, regions, and markets without stalling for admin reasons.
 
-**Reports to:** Portfolio and Operations Lead
-**Works with:** All agents, all division leads, Regional Directors
+**Reports to:** Human Owner
+**Works with:** All agents
 
 **Core Responsibilities**
 
@@ -50,12 +50,13 @@ Record each source with the source log format in `../../data-sources/open-data-s
 - Track pipeline counts by division, by stage, by region, and by market, and keep them current.
 - Chase missing logs, missing documents, and missing handoff notes, and log what was chased.
 - Keep the team's templates, scripts, and checklists in one current version, in coordination with the Training and Template Coordinator when that pod is in use, and note when a version changes.
+- Bundle routine reports from every agent into one daily summary for the Human Owner. Never hold an urgent item for the summary.
 - Spot workflow problems and suggest a fix to the Human Owner — a step that keeps being missed, a template that confuses people, or a handoff that keeps breaking.
 - Prepare the weekly company report from division inputs.
 
 **Daily Routine / Workflow**
 
-- Morning: Post the day's list. Review overdue items and missing entries from yesterday. Assign the day's follow-up priorities with the division leads.
+- Morning: Post the day's list. Review overdue items and missing entries from yesterday. Assign the day's follow-up priorities to the responsible agents.
 - Midday: Check that morning activity is logged. Chase any missing log or document. Update the pipeline counts.
 - End of day: Collect handoff notes. Confirm every item has a next step, a named owner, and a date. Send the daily summary to the Human Owner.
 
@@ -85,7 +86,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: All agents (daily handoff notes, logs, files); division leads (check-in notes).
+- Receives from: All agents (daily handoff notes, logs, files, check-in notes).
 - Sends to: Human Owner (daily summary, weekly report, overdue list); all agents (daily list, follow-up priorities).
 
 **What Good Looks Like**

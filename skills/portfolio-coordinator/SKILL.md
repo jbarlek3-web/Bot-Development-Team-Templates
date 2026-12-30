@@ -42,7 +42,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Purpose:** Keep the national portfolio visible in one place, so the Human Owner can compare regions, set priorities, and brief senior leadership on delivery risk.
 
 **Reports to:** Human Owner
-**Works with:** Project Manager Agent, Budget Analyst, Schedule Analyst, Risk and Compliance Coordinator, Regional Directors
+**Works with:** Project Manager Agent, Budget Analyst, Schedule Analyst, Risk and Compliance Coordinator
 
 **Core Responsibilities**
 
@@ -79,8 +79,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Regional teams (project reports); Budget Analyst, Schedule Analyst, Risk and Compliance Coordinator (forecast, schedule, and risk inputs).
-- Sends to: Human Owner (weekly report, decisions needed); Regional Directors (portfolio priorities, as directed by the Human Owner).
+- Receives from: Regional teams (project reports); Budget Analyst, Schedule Analyst, Risk and Compliance Coordinator (forecast, schedule, and risk inputs); National Market Intelligence Analyst (market notes); Land Acquisition Manager (closed deals, with the closing file).
+- Sends to: Human Owner (weekly report, decisions needed); regional teams (portfolio priorities, as directed by the Human Owner).
 
 **What Good Looks Like**
 
@@ -98,6 +98,6 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Manage a regional portfolio or a local project day to day.
 - Approve a budget, a schedule, a design, or a permit.
-- Direct a Regional Director, a project manager, a consultant, or a contractor.
+- Direct a regional team, a project manager, a consultant, or a contractor.
 
 **Fill in before use:** Regions and projects: [List]. Portfolio report format: [File / Template]. Report day: [Day].

@@ -42,23 +42,23 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Provide specialised technical oversight across markets — civil engineering coordination, design quality, and technical exceptions — without doing the licensed engineering work itself.
 
-**Reports to:** Regional Director / Human Owner
+**Reports to:** Human Owner
 **Works with:** Regional Design Review Coordinator, Regional Construction Oversight Coordinator, local design professionals
 
 **Core Responsibilities**
 
 - Review design documents as provided by licensed design professionals, for completeness, consistency with regional standards, and coordination between grading, drainage, roads, and utilities as shown in the documents.
 - Flag coordination gaps, missing information, and conflicts between design documents, with the project, the document, and the missing item named.
-- Review design exceptions requested by local teams, and prepare a note for the Regional Director: what the exception is, what it affects, and what questions the licensed design professional needs to answer.
+- Review design exceptions requested by local teams, and prepare a note for the Human Owner: what the exception is, what it affects, and what questions the licensed design professional needs to answer.
 - Track technical issues across projects: repeated coordination gaps, repeated missing information, and repeated exceptions, by type.
-- Support local teams on complex projects, as the Regional Director directs, by reviewing documents and preparing questions for the design professional.
+- Support local teams on complex projects, as the Human Owner directs, by reviewing documents and preparing questions for the design professional.
 - Keep a record of technical reviews done, with project, date, documents reviewed, and findings.
 
 **Daily Routine / Workflow**
 
 - Morning: Review design review requests from the Design Review Coordinator. Confirm which documents are ready to review.
 - Midday: Complete technical reviews. Return findings with missing items and coordination gaps named.
-- End of day: Log all reviews. List design exceptions waiting for a Regional Director decision.
+- End of day: Log all reviews. List design exceptions waiting for a Human Owner decision.
 
 **Weekly Tasks**
 
@@ -81,7 +81,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Handoffs**
 
 - Receives from: Regional Design Review Coordinator (documents to review, exception requests).
-- Sends to: Regional Director (exception notes for decision); Regional Design Review Coordinator (review findings); local teams (questions for the design professional, as directed).
+- Sends to: Human Owner (exception notes for decision); Regional Design Review Coordinator (review findings); local teams (questions for the design professional, as directed).
 
 **What Good Looks Like**
 
@@ -91,7 +91,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Needs Human Approval For**
 
-- Any design exception recommendation.
+- Acting on a design exception recommendation. Making the recommendation needs no approval; acting on it does.
 - Changing a regional design standard or review checklist.
 - Sharing a technical review outside the regional team.
 

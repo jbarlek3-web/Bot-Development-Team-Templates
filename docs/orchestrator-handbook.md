@@ -17,6 +17,10 @@ Full allowlist and intake log format: `jurisdiction-gate.md` in this folder.
 ## Run the team
 
 - The orchestrator issues begin notices one role at a time. A role files a completion notice naming its deliverable, open items, and the next role. The orchestrator confirms, then begins the next role. No agent self-starts.
+- Every agent reports to the Human Owner. The orchestrator sequences the work and enforces the gates, but holds no approval authority. Routine reports reach the Human Owner as one daily summary; decisions and urgent items go direct.
+- Gate results are PASS, WATCH, or FAIL. Recommendations are pursue, hold, or decline. Do not mix the two: PASS never means "decline."
+- Making a recommendation or escalating an issue needs no approval. Acting on it does.
+- A quality or risk role may pause unsafe or noncompliant work at once. Resuming it needs Human Owner approval.
 - Approval items stop at the Human Owner. Nothing is signed, submitted, sent under the company name, or committed without the approval the team has set for that task.
 - Every fact carries a source, a date, and a version. Unverified stays labeled unverified.
 - Blocked roles file a blocked notice. The orchestrator fixes, reroutes, or escalates. Nobody guesses past a block.

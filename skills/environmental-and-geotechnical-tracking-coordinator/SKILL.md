@@ -43,7 +43,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Design and Engineering Coordination
 **Purpose:** Track environmental and geotechnical work across projects, so reports, findings, and follow-ups are filed, current, and passed to the right team on time.
 
-**Reports to:** Design and Engineering Coordination Lead
+**Reports to:** Human Owner
 **Works with:** Due Diligence Coordinator, Design Coordination Agent, Civil Engineering Review Coordinator
 
 **Core Responsibilities**

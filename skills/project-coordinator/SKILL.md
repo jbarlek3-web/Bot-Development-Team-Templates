@@ -39,7 +39,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Keep the project organised day to day, so schedules, approval logs, documents, and follow-ups do not slip while the project moves.
 
-**Reports to:** Land Development Manager / Human Owner
+**Reports to:** Human Owner
 **Works with:** All agents, consultants, and contractors through the Human Owner
 
 **Core Responsibilities**

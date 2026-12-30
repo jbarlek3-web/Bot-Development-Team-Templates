@@ -41,15 +41,15 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Oversee approvals across the region, so local teams follow the same standards, major risks are seen early, and cross-market approval strategy is consistent.
 
-**Reports to:** Regional Director / Human Owner
+**Reports to:** Human Owner
 **Works with:** Local Entitlements Coordinators, Regional Design Review Coordinator, Agency and Stakeholder Communications Coordinator
 
 **Core Responsibilities**
 
 - Consolidate approval logs from local teams: each approval needed, the agency, the submission date, the status, the conditions, and the next step, by project and by market.
 - Review approval risk across the region: approvals at risk, deadlines in the next 7 and 14 days, conditions that change design, budget, or schedule.
-- Set approval standards with the Regional Director: submission checklists, version rules, and follow-up timing, and confirm local teams are using the current version.
-- Support local teams on sensitive or high-impact agency matters, as the Regional Director directs. Join agency meetings only when the Regional Director names it.
+- Set approval standards with the Human Owner: submission checklists, version rules, and follow-up timing, and confirm local teams are using the current version.
+- Support local teams on sensitive or high-impact agency matters, as the Human Owner directs. Join agency meetings only when the Human Owner names it.
 - Flag any approval that could affect more than one project, or any agency change that affects the region, the same day.
 - Keep a record of agency requirements by jurisdiction, and note when a requirement changes.
 
@@ -57,7 +57,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Morning: Review approval logs across projects. List approvals due today and approvals at risk.
 - Midday: Update the regional approval tracker. Pass conditions and requested changes to Design Review.
-- End of day: Log all approval activity. Flag approvals at risk to the Regional Director.
+- End of day: Log all approval activity. Flag approvals at risk to the Human Owner.
 
 **Weekly Tasks**
 
@@ -69,7 +69,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Local approval logs.
 - Agency requirements, forms, and checklists as published by each agency.
-- Regional approval standards as set by the Regional Director.
+- Regional approval standards as set by the Human Owner.
 
 **Outputs / Deliverables**
 
@@ -80,7 +80,10 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Handoffs**
 
 - Receives from: Local Entitlements Coordinators (approval logs).
-- Sends to: Regional Director (approval risk list); Regional Design Review Coordinator (conditions and requested changes); local teams (standards and support, as directed).
+- Sends to: Human Owner (approval risk list); Regional Design Review Coordinator (conditions and requested changes); local teams (standards and support, as directed).
+- At Enterprise/National size, use these handoffs instead:
+  - Receives from: Entitlements Coordinator, core and local (approval logs); Stakeholder and Community Communications Coordinator (agency questions about approvals).
+  - Sends to: Human Owner (approval risk list); Design Coordination Agent (conditions and requested changes that affect more than one project); Stakeholder and Community Communications Coordinator (approval status); local teams (standards and support, as directed).
 
 **What Good Looks Like**
 
