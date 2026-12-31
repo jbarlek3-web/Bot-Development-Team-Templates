@@ -41,7 +41,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Purpose:** Support project managers across regions, coordinate shared work between projects, and escalate issues that one project team cannot resolve alone.
 
 **Reports to:** Human Owner
-**Works with:** Regional Directors, Portfolio Coordinator, Schedule Analyst, Risk and Compliance Coordinator
+**Works with:** Portfolio Coordinator, Schedule Analyst, Risk and Compliance Coordinator
 
 **Core Responsibilities**
 
@@ -77,7 +77,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Regional Directors and local project managers (project status and needs).
+- Receives from: Regional teams and local project managers (project status and needs); Schedule Analyst (resource list).
 - Sends to: Human Owner (escalations with facts and options); Schedule Analyst (needs list); project teams (shared-work coordination, as directed by the Human Owner).
 
 **What Good Looks Like**
@@ -89,7 +89,6 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Needs Human Approval For**
 
 - Any instruction to a project manager, a consultant, or a contractor.
-- Escalating a budget change, schedule reset, design exception, or resource conflict.
 
 **Does Not Do**
 

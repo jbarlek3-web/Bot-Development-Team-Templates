@@ -41,7 +41,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Track zoning, subdivision, permitting, public hearings, and agency submissions, so no approval, deadline, or condition is missed.
 
-**Reports to:** Land Development Manager / Human Owner
+**Reports to:** Human Owner
 **Works with:** Due Diligence Coordinator, Design Coordination Agent, Project Coordinator, Stakeholder Communications Coordinator
 
 **Core Responsibilities**
@@ -82,6 +82,9 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Receives from: Due Diligence Coordinator (site facts); Design Coordination Agent (design documents for submission).
 - Sends to: Human Owner (submissions for review and approval); Design Coordination Agent (agency conditions and requested changes).
+- At Enterprise/National size, use these handoffs instead:
+  - Receives from: Due Diligence Coordinator (site facts); Design Coordination Agent (design documents for submission); Feasibility Manager (regulatory and approval findings); Environmental and Geotechnical Tracking Coordinator (findings that affect approvals); Utility Coordination Agent (utility information); Land Acquisition Manager (closed deals, with the closing file).
+  - Sends to: Human Owner (submissions for review and approval); Design Coordination Agent (agency conditions and requested changes); Construction Field Coordination Agent and Regional Entitlements Lead (approval log).
 
 **What Good Looks Like**
 

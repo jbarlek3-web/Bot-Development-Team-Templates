@@ -41,8 +41,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Portfolio and Operations
 **Purpose:** Track project budgets across regions, and give the Human Owner a clear, sourced forecast of where the portfolio stands against approved budgets.
 
-**Reports to:** Portfolio and Operations Lead
-**Works with:** Local and regional budget analysts, Construction / Field Coordination Agent, Portfolio Coordinator
+**Reports to:** Human Owner
+**Works with:** Local and regional budget analysts, Construction Field Coordination Agent, Portfolio Coordinator
 
 **Core Responsibilities**
 
@@ -77,7 +77,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Regional budget analysts (budget trackers); Construction / Field Coordination Agent (progress and change orders).
+- Receives from: regional pod budget analysts (budget trackers); Construction Field Coordination Agent (progress and change orders); Feasibility Manager (financial modeling and construction viability findings).
 - Sends to: Human Owner (weekly report, forecast, variance list); Portfolio Coordinator (forecast inputs).
 
 **What Good Looks Like**

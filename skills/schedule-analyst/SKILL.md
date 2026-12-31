@@ -41,7 +41,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Portfolio and Operations
 **Purpose:** Track schedules and shared resources across regions, so the Human Owner can see where capacity is tight, where it is free, and where a bottleneck needs a shift.
 
-**Reports to:** Portfolio and Operations Lead
+**Reports to:** Human Owner
 **Works with:** Project Manager Agent, Budget Analyst, Portfolio Coordinator
 
 **Core Responsibilities**
@@ -79,8 +79,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Regional teams (schedules); Project Manager Agent (project needs).
-- Sends to: Human Owner (schedule risk list, resource shift recommendations); Portfolio Coordinator (schedule inputs).
+- Receives from: Regional teams (schedules); Project Manager Agent (project needs); Construction Field Coordination Agent (progress and change orders).
+- Sends to: Human Owner (schedule risk list, resource shift recommendations); Portfolio Coordinator (schedule inputs); Construction Field Coordination Agent (project schedule); Project Manager Agent (resource list).
 
 **What Good Looks Like**
 

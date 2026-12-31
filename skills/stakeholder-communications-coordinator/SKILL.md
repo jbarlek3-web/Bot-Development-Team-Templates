@@ -39,8 +39,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Keep landowners, builders, agencies, utilities, and community contacts informed with accurate, approved messages, so replies do not slip and no one receives a promise the team has not approved.
 
-**Reports to:** Land Development Manager / Human Owner
-**Works with:** Entitlements Coordinator, Project Coordinator, Construction / Field Coordination Agent
+**Reports to:** Human Owner
+**Works with:** Entitlements Coordinator, Project Coordinator, Construction Field Coordination Agent
 
 **Core Responsibilities**
 

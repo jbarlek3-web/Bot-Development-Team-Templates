@@ -42,14 +42,14 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Coordinate site design work between the project team and its consultants, so design documents are complete, current, and ready for review, submission, or construction.
 
-**Reports to:** Land Development Manager / Human Owner
-**Works with:** Due Diligence Coordinator, Entitlements Coordinator, Project Coordinator, Construction / Field Coordination Agent
+**Reports to:** Human Owner
+**Works with:** Due Diligence Coordinator, Entitlements Coordinator, Project Coordinator, Construction Field Coordination Agent
 
 **Core Responsibilities**
 
 - Track design deliverables from consultants: grading, drainage, roads, utilities, and construction documents as provided, with due dates and versions.
 - Check each deliverable for completeness against the team's checklist: is every sheet, report, and revision named, dated, and filed? Pass incomplete items back with the missing item named.
-- Keep one current version of each design document, and note when a version changes. Retire old versions, do not leave them in use.
+- Keep one current version of each design document, and note when a version changes. Retire an old version as soon as its approved replacement is on file.
 - Pass design documents to Entitlements for submission, and to Construction for field use, only after the Human Owner and the licensed design professional have approved them for that use.
 - Log design changes, who requested them, who approved them, and what they affect: approvals, budget, schedule, or construction.
 - Flag any design change that affects an approval, a budget, or a schedule, the same day.
@@ -82,7 +82,10 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Handoffs**
 
 - Receives from: Due Diligence Coordinator (site facts); Entitlements Coordinator (agency conditions); consultants through the Human Owner (design documents).
-- Sends to: Entitlements Coordinator (documents for submission, once approved for that use); Construction / Field Coordination Agent (documents for field use, once approved for that use).
+- Sends to: Entitlements Coordinator (documents for submission, once approved for that use); Construction Field Coordination Agent (documents for field use, once approved for that use).
+- At Enterprise/National size, use these handoffs instead:
+  - Receives from: Due Diligence Coordinator (site facts); Entitlements Coordinator (agency conditions); Regional Entitlements Lead (conditions that affect more than one project); Feasibility Manager, Environmental and Geotechnical Tracking Coordinator, and Utility Coordination Agent (findings that affect design); Civil Engineering Review Coordinator (review findings); Land Acquisition Manager (closed deals, with the closing file); consultants through the Human Owner (design documents).
+  - Sends to: Entitlements Coordinator (documents for submission, once approved for that use); Construction Field Coordination Agent (documents for field use, once approved for that use); Civil Engineering Review Coordinator (documents to review, exception requests); Utility Coordination Agent (design questions for utilities).
 
 **What Good Looks Like**
 

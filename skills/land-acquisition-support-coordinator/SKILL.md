@@ -44,7 +44,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Purpose:** Support the Land Acquisition Manager and the land acquisition process with organised files, checklists, and follow-ups, so the Human Owner and legal counsel have a complete record for every site under review and every deal moving toward closing.
 
 **Division:** Acquisition and Feasibility
-**Reports to:** Acquisition and Feasibility Lead
+**Reports to:** Human Owner
 **Works with:** Land Acquisition Manager, Site Feasibility Analyst, Due Diligence Coordinator, legal counsel through the Human Owner
 
 **Core Responsibilities**
@@ -59,7 +59,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Daily Routine / Workflow**
 
 - Morning: Review acquisition files with milestones due today and this week.
-- Midday: Update checklists and files as documents arrive. Chase missing documents through the Project Coordinator.
+- Midday: Update checklists and files as documents arrive. Chase missing documents through the Operations Coordinator.
 - End of day: Log all acquisition activity. List files still missing a document or a decision.
 
 **Weekly Tasks**

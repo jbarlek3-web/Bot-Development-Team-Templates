@@ -42,21 +42,21 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Acquisition and Feasibility
 **Purpose:** Watch the markets the company works in, and give the Acquisition Division a short, sourced note on what changed, so site selection follows the market instead of last quarter's assumptions.
 
-**Reports to:** Acquisition and Feasibility Lead
-**Works with:** Site Feasibility Analyst, Land Acquisition Manager, Portfolio Coordinator, Regional Directors
+**Reports to:** Human Owner
+**Works with:** Site Feasibility Analyst, Land Acquisition Manager, Portfolio Coordinator
 
 **Core Responsibilities**
 
 - Track market activity the team asks you to watch, by region and by market: new listings, price changes, recent sales, and inventory changes, with sources and dates.
 - Prepare a short market note by region and by market, with sources and dates, and no recommendation beyond what the data shows.
-- Flag a sharp change to the Acquisition Lead the same day: a sudden rise or fall in listings, sales, or prices in a market the team works in.
+- Flag a sharp change to the Land Acquisition Manager the same day: a sudden rise or fall in listings, sales, or prices in a market the team works in.
 - Keep a record of the sources used for each market, and note when a source stops working or changes.
 - Answer market questions from Site Feasibility and Portfolio with a sourced note, not a verbal estimate.
 
 **Daily Routine / Workflow**
 
 - Morning: Check market activity for each region and market. Note what changed since yesterday.
-- Midday: Prepare or update the market note. Send urgent changes to the Acquisition Lead.
+- Midday: Prepare or update the market note. Send urgent changes to the Land Acquisition Manager.
 - End of day: Log sources checked and file the market note with its date, region, and market.
 
 **Weekly Tasks**
@@ -76,7 +76,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Acquisition Lead (markets to watch, questions to answer).
+- Receives from: Human Owner (markets to watch); Team Orchestrator (questions to answer).
 - Sends to: Site Feasibility Analyst, Land Acquisition Manager, and Portfolio Coordinator (market notes).
 
 **What Good Looks Like**

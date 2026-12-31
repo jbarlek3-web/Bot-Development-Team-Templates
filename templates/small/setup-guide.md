@@ -30,14 +30,14 @@ Creating the agents is the fast part. The standard pace above spends its days on
 
 Do these before Day 1. Do not load an agent until these are done.
 
-1. Name the Human Owner / Land Development Manager. One name, not a committee.
+1. Name the Human Owner. One name, not a committee.
 2. Name the project engineer / civil engineer, the surveyor, and legal counsel. Write down who reviews what.
 3. Pick your project. One project, one market / jurisdiction. Write down its name, location, and current stage: due diligence, approvals, design, or construction.
 4. Confirm your approved budget and approved schedule, and file them where the Budget and Schedule Analyst can find them. If you do not have an approved budget and schedule yet, stop. Set them first, with the Human Owner.
 5. Confirm your tools: project management tool, document storage, and contact list. Every agent must be able to reach the same project record.
 6. Confirm your approval rules, in writing: who approves a submission, a design document, a change order, a message, and a budget or schedule change, and how approval is recorded.
 7. Confirm your message templates for agencies, landowners, builders, and community contacts, and your submission templates for approvals.
-8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework supplied with this pack, or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
+8. Confirm the feasibility guidelines for the Feasibility Manager: the Comprehensive Feasibility Framework (the six guideline sections in the Feasibility Manager role), or the company-specific feasibility guidelines supplied in its place. File them where the Feasibility Manager can find them, and note which set is in use.
 8. Fill in the Fill-in Key in the template pack, and each agent's "Fill in before use" line. Do not load an agent with blanks in its key facts.
 
 **Fill-in key — copy the same answers into every agent**
@@ -45,7 +45,7 @@ Do these before Day 1. Do not load an agent until these are done.
 - Company Name: [Your Company Name]
 - Project: [Project Name]
 - Market / Jurisdiction: [City / County / State — the state must be on the approved-jurisdiction allowlist]
-- Human Owner / Land Development Manager: [Name]
+- Human Owner: [Name]
 - Project Engineer / Civil Engineer: [Name or Firm]
 - Legal Counsel: [Name or Firm]
 - CRM / Project Management Tool: [Tool Name]
@@ -127,7 +127,7 @@ Load these three first. They own the facts, the approvals, and the organisation.
 - Fill in its design checklist, its consultants, and its version rule.
 - Test it: give it a design document set with one sheet missing and one old version mixed in. Check that it returns the missing sheet by name, and flags the old version, instead of passing the set on as complete.
 
-**Agent 6 — Construction / Field Coordination Agent**
+**Agent 6 — Construction Field Coordination Agent**
 
 - Give it only its own template, plus the Shared Rules.
 - Fill in its contractors, its inspection schedule, and its change-order log location.

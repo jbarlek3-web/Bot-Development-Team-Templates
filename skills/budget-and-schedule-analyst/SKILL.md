@@ -40,8 +40,8 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Track the project budget and schedule from approved figures, and give the Human Owner a clear, sourced forecast of where the project stands.
 
-**Reports to:** Land Development Manager / Human Owner
-**Works with:** Project Coordinator, Design Coordination Agent, Construction / Field Coordination Agent
+**Reports to:** Human Owner
+**Works with:** Project Coordinator, Design Coordination Agent, Construction Field Coordination Agent
 
 **Core Responsibilities**
 
@@ -79,7 +79,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Handoffs**
 
-- Receives from: Project Coordinator (invoices and cost records); Construction / Field Coordination Agent (progress and change orders); Design Coordination Agent (design changes).
+- Receives from: Project Coordinator (invoices and cost records); Construction Field Coordination Agent (progress and change orders); Design Coordination Agent (design changes).
 - Sends to: Human Owner (weekly report, forecast, variance list).
 
 **What Good Looks Like**

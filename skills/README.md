@@ -13,7 +13,7 @@ Start with the orchestrator: [Team Orchestrator](team-orchestrator/SKILL.md).
 - [Budget and Forecast Analyst](budget-and-forecast-analyst/SKILL.md)
 - [Budget and Schedule Analyst](budget-and-schedule-analyst/SKILL.md)
 - [Civil Engineering Review Coordinator](civil-engineering-review-coordinator/SKILL.md)
-- [Construction / Field Coordination Agent](construction-field-coordination-agent/SKILL.md)
+- [Construction Field Coordination Agent](construction-field-coordination-agent/SKILL.md)
 - [Design Coordination Agent](design-coordination-agent/SKILL.md)
 - [Document and Records Coordinator](document-and-records-coordinator/SKILL.md)
 - [Due Diligence Coordinator](due-diligence-coordinator/SKILL.md)

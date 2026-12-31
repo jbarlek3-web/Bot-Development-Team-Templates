@@ -40,7 +40,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Division:** Portfolio and Operations
 **Purpose:** Keep agencies, utilities, landowners, builders, and community contacts across regions informed with accurate, approved messages, so replies do not slip and no one receives a promise the team has not approved.
 
-**Reports to:** Portfolio and Operations Lead
+**Reports to:** Human Owner
 **Works with:** Regional Entitlements Lead, regional communications coordinators, Project Manager Agent
 
 **Core Responsibilities**

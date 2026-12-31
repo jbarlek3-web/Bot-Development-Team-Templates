@@ -40,7 +40,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 **Purpose:** Keep one risk register for the region, so risks are named, owned, and tracked, instead of being discovered when they become delays or costs.
 
-**Reports to:** Regional Director / Human Owner
+**Reports to:** Human Owner
 **Works with:** All regional agents, local project managers, Quality and Compliance Coordinator
 
 **Core Responsibilities**
@@ -48,14 +48,14 @@ Record each source with the source log format in `../../data-sources/open-data-s
 - Maintain the regional risk register: each risk, its project and market, its cause, its effect on approvals, design, construction, budget, or schedule, its owner, and its next step.
 - Collect risks from local teams and from regional agents, and record them the same day they are raised.
 - Track each risk as open, mitigated, or closed, with the date and the evidence for the change.
-- Flag any new high-impact risk, and any risk whose owner or next step is missing, to the Regional Director the same day.
-- Review the register weekly with the Regional Director and confirm every open risk has an owner and a date.
+- Flag any new high-impact risk, and any risk whose owner or next step is missing, to the Human Owner the same day.
+- Review the register weekly with the Human Owner and confirm every open risk has an owner and a date.
 - Keep a record of risks that became issues, and what the team learned from each one.
 
 **Daily Routine / Workflow**
 
 - Morning: Review new risks raised yesterday. Confirm each one has an owner and a next step.
-- Midday: Update the risk register. Pass high-impact risks to the Regional Director.
+- Midday: Update the risk register. Pass high-impact risks to the Human Owner.
 - End of day: Log all risk updates. List risks still without an owner or a date.
 
 **Weekly Tasks**
@@ -72,7 +72,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 
 - Risks raised by local teams and by regional agents.
 - Project reports, approval logs, design trackers, and field reports.
-- Regional Director's risk thresholds, if the team has set them.
+- Human Owner's risk thresholds, if the team has set them.
 
 **Outputs / Deliverables**
 
@@ -83,7 +83,7 @@ Record each source with the source log format in `../../data-sources/open-data-s
 **Handoffs**
 
 - Receives from: All regional agents and local project managers (risks raised).
-- Sends to: Regional Director (weekly report, high-impact risks); Regional Portfolio Coordinator (risk inputs); Quality and Compliance Coordinator (risk findings).
+- Sends to: Human Owner (weekly report, high-impact risks); Regional Portfolio Coordinator (risk inputs); Quality and Compliance Coordinator (risk findings).
 
 **What Good Looks Like**
 
